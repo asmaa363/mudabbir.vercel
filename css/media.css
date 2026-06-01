@@ -1,0 +1,119 @@
+@media (max-width:768px){
+
+.layout{
+    display:none;
+}
+
+.main-content{
+    margin-right:0;
+    padding:15px;
+}
+
+.content{
+    flex-direction:column;
+    height:auto;
+    gap:15px;
+}
+
+.cont1{
+    width:100%;
+}
+
+.cont2{
+    width:100%;
+    justify-content:space-between;
+    padding:0;
+}
+
+.box{
+    grid-template-columns:1fr;
+}
+
+.box1{
+    grid-template-columns:1fr;
+}
+
+.table1{
+    grid-column:auto;
+    grid-row:auto;
+}
+
+.finance-grid{
+    grid-template-columns:1fr;
+}
+
+.payment-methods{
+    grid-column:auto;
+}
+
+.budget-overview{
+    grid-column:auto;
+}
+
+.income-expense{
+    grid-column:auto;
+}
+
+.account-summary{
+    grid-column:auto;
+}
+
+.visa-card,
+.master-card,
+.paypal-card{
+    width:100%;
+}
+
+.paying{
+    grid-template-columns:1fr;
+}
+
+table{
+    display:block;
+    overflow-x:auto;
+    white-space:nowrap;
+}
+
+}
+@media (min-width:769px) and (max-width:1199px){
+
+.layout{
+    width:220px;
+}
+
+.main-content{
+    margin-right:220px;
+}
+
+.box{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.item3{
+    grid-column:1/-1;
+}
+
+.box1{
+    grid-template-columns:1fr;
+}
+
+.table1{
+    grid-column:auto;
+    grid-row:auto;
+}
+
+.finance-grid{
+    grid-template-columns:1fr 1fr;
+}
+
+.payment-methods{
+    grid-column:1/-1;
+}
+
+.visa-card,
+.master-card,
+.paypal-card{
+    width:100%;
+}
+
+}
